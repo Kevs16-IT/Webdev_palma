@@ -1,0 +1,246 @@
+/* --- Enhanced CSS Variables for a Cooler Aesthetic --- */
+:root {
+    /* --- Palette inspired by modern UI trends --- */
+    --primary-bg-color: #f0f4f8; /* Light, airy background */
+    --secondary-bg-color: #ffffff; /* Clean white for containers */
+    --text-color-dark: #333333; /* Deep charcoal for readability */
+    --text-color-light: #ffffff; /* Crisp white for contrast */
+    --heading-color: #2c3e50; /* Sophisticated navy for headings */
+    --accent-color: #3498db; /* Vibrant blue for highlights */
+    --accent-hover-color: #2980b9; /* Slightly darker for hover states */
+    --navbar-bg-color: rgba(255, 255, 255, 0.9); /* Translucent navbar */
+    --box-shadow-light: 0 4px 12px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+    --box-shadow-medium: 0 6px 16px rgba(0, 0, 0, 0.1); /* Enhanced shadow */
+    --spacing-small: 8px;
+    --spacing-medium: 16px;
+    --spacing-large: 24px;
+    --border-radius-medium: 10px; /* Slightly more rounded */
+    --transition-duration: 0.3s; /* Standard transition duration */
+    --font-stack: 'Roboto', 'Arial', sans-serif; /* Modern font stack */
+}
+
+/* --- Import Roboto font from Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* --- Resetting browser defaults for consistency --- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- General Body and Layout --- */
+body {
+    background-color: var(--primary-bg-color);
+    font-family: var(--font-stack);
+    min-height: 100vh;
+    line-height: 1.7;
+    color: var(--text-color-dark);
+    overflow-x: hidden; /* Prevents horizontal scroll */
+    transition: background-color var(--transition-duration);
+}
+
+/* --- Improved Typography --- */
+p {
+    text-align: justify;
+    margin-bottom: var(--spacing-medium);
+    font-weight: 400; /* Regular font weight for body text */
+}
+
+/* --- Enhanced Container --- */
+.container {
+    max-width: 960px; /* Slightly wider for a more spacious feel */
+    margin: var(--spacing-large) auto;
+    background-color: var(--secondary-bg-color);
+    padding: var(--spacing-large);
+    border-radius: var(--border-radius-medium);
+    box-shadow: var(--box-shadow-light);
+    transition: box-shadow var(--transition-duration);
+}
+
+.container:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); /* Lift effect on hover */
+}
+
+/* --- Sleek Image Styling --- */
+img {
+    width: 100%;
+    max-height: 450px; /* Slightly increased max height */
+    object-fit: cover;
+    display: block;
+    border-radius: var(--border-radius-medium);
+    margin-bottom: var(--spacing-large);
+    box-shadow: var(--box-shadow-light);
+    transition: transform var(--transition-duration), box-shadow var(--transition-duration);
+}
+
+img:hover {
+    transform: scale(1.03); /* More pronounced scale effect */
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15); /* Enhanced shadow on image hover */
+}
+
+/* --- Modern Heading 1 --- */
+h1 {
+    font-family: var(--font-stack);
+    text-align: center;
+    color: var(--heading-color);
+    margin-bottom: var(--spacing-medium);
+    padding: var(--spacing-small) 0;
+    font-weight: 700; /* Bold font weight for emphasis */
+    letter-spacing: -0.02em; /* Slightly tighter letter spacing */
+}
+
+/* --- Refined Navbar --- */
+.navbar {
+    background-color: var(--navbar-bg-color);
+    padding: var(--spacing-small) 0;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: var(--box-shadow-medium);
+    z-index: 1000;
+    backdrop-filter: blur(10px); /* Glassy effect */
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar li {
+    margin: 0 var(--spacing-medium);
+}
+
+.navbar a {
+    color: var(--text-color-dark);
+    text-decoration: none;
+    font-size: 18px;
+    padding: var(--spacing-small) var(--spacing-medium);
+    transition: color var(--transition-duration), background-color var(--transition-duration);
+    border-radius: var(--border-radius-medium);
+    font-weight: 500; /* Medium font weight for navbar links */
+}
+
+.navbar a:hover {
+    background-color: var(--accent-color);
+    color: var(--text-color-light);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Subtle shadow on hover */
+}
+
+/* --- General Link Styling --- */
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color var(--transition-duration), text-decoration var(--transition-duration);
+}
+
+a:hover {
+    color: var(--accent-hover-color);
+    text-decoration: underline;
+}
+
+/* --- Polished Description Section --- */
+.description {
+    font-family: var(--font-stack);
+    font-size: 1.15em; /* Slightly larger */
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: var(--spacing-large);
+    color: var(--text-color-dark);
+    font-weight: 400;
+}
+
+/* --- Modern Heading 2 --- */
+h2 {
+    font-family: var(--font-stack);
+    color: var(--heading-color);
+    margin-top: var(--spacing-large);
+    margin-bottom: var(--spacing-medium);
+    font-weight: 500; /* Semi-bold */
+}
+
+/* --- Streamlined Municipality List --- */
+.municipality-list {
+    columns: 2;
+    column-gap: var(--spacing-large);
+    font-size: 1em;
+    padding-left: var(--spacing-large);
+    background-color: transparent; /* No background color */
+    list-style-type: disc;
+}
+
+/* --- Refined Municipality Item --- */
+.mun {
+    color: var(--text-color-dark);
+    border-radius: var(--border-radius-medium);
+    margin-left: var(--spacing-small);
+    margin-right: var(--spacing-small);
+    padding: var(--spacing-small) 0;
+    transition: background-color var(--transition-duration), color var(--transition-duration);
+}
+
+.mun:hover {
+    background-color: rgba(0, 0, 0, 0.05); /* Subtle hover feedback */
+    color: var(--accent-color);
+}
+
+/* --- Stylish Section --- */
+section {
+    margin: var(--spacing-medium) var(--spacing-small);
+    padding: var(--spacing-large);
+    border-radius: var(--border-radius-medium);
+    background-color: var(--secondary-bg-color);
+    box-shadow: var(--box-shadow-light);
+    transition: box-shadow var(--transition-duration);
+}
+
+section:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Subtle lift effect on hover */
+}
+
+/* --- Maps Section --- */
+.Maps {
+    margin-top: 60px; /* Retain top margin */
+}
+
+/* --- Elegant Footer --- */
+.FooterOne {
+    margin-top: var(--spacing-large);
+    padding: var(--spacing-medium);
+    background-color: var(--heading-color);
+    color: var(--text-color-light);
+    text-align: center;
+    border-radius: 0;
+    font-size: 0.9em; /* Slightly smaller for a subtle look */
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+    .container {
+        margin: var(--spacing-medium) var(--spacing-small);
+        padding: var(--spacing-medium);
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    .navbar li {
+        margin: var(--spacing-small);
+    }
+
+    .municipality-list {
+        columns: 1;
+        padding-left: 0;
+    }
+
+    img {
+        max-height: 300px; /* Adjusted for smaller screens */
+    }
+}

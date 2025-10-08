@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in</title>
+    <link rel="stylesheet" href="Log-in.css">
+</head>
+<body>
+
+    <script>
+        function toggleMenu() {
+            const sidebar = document.getElementById("sidebar");
+            sidebar.classList.toggle("open");
+        }
+    </script>
+
+    <div class="ZamboSur"><h3>ZamboSur</h3>
+    </div>
+
+    <div class="hamburger-menu" onclick="toggleMenu()">&#9776;</div>
+    <div class="sidebar" id="sidebar">
+
+        <h1>Menu</h1>
+        <a href="index.html" class="active">HOME</a>
+        <a href="Places.html">PLACES</a>
+        <a href="Delicacies.html">DELICACIES</a>
+        <a href="Log-in.html">LOG IN</a>
+    </div>
+
+    <div class="login-box">
+        <img src="logo.png" class="logo" alt="Logo">
+        <h2>ZamboSur Portal</h2>
+        <p>Province of ZamboSur</p>
+
+        <form onsubmit="return loginCheck()">
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <div class="options">
+                <label><input type="checkbox"> Remember </label>
+            </div>
+            <p id="successMessage" style="color: green; display:none;">Successfully logged in!</p>
+            <p id="errorMessage" style="color: red; display:none;">Invalid username or password.</p>
+
+            <!-- Wrap buttons in a div for better layout control -->
+            <div class="button-container">
+                <button type="submit" class="create-btn log-in-btn">LOG IN</button>
+                <button type="button" class="create-btn">CREATE ACCOUNT</button>
+            </div>
+
+        <footer>
+            <small>&copy; Zamboanga Del Sur<br>Powered by: Province of ZamboSur.</small>
+        </footer>
+    </div>
+
+    <script>
+        function loginCheck() {
+            var username = document.getElementById("username").value;
+            var password = document.getElementById("password").value;
+
+            // Clear both messages first
+            document.getElementById("successMessage").style.display = "none";
+            document.getElementById("errorMessage").style.display = "none";
+
+            // **Replace with your actual login check!**
+            if (username === "PALMA" && password === "123") {
+                document.getElementById("successMessage").style.display = "block";
+
+                // Delay redirection by 2 seconds (2000 milliseconds)
+                setTimeout(function() {
+                    window.location.href = "index.html"; // Redirect to index.html
+                }, 2000); // 2000 milliseconds = 2 seconds
+
+                return false; // Prevent immediate form submission
+            } else {
+                document.getElementById("errorMessage").style.display = "block";
+                return false; // Prevent form submission
+            }
+        }
+    </script>
+
+</body>
+</html>
